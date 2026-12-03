@@ -1,60 +1,56 @@
-# 👋 Hi, I'm Lucas Martinez 👨‍💻
+# 👋 Hi, I'm Lucas Gastón Martínez 👨‍💻
 
-**Functional Analyst | Process Optimization Specialist | Cybersecurity Enthusiast**
+**Functional Analyst | Cybersecurity & GRC Specialist | IT Operations & Data-Driven Solutions**
 
-I am a professional with a solid background in operational workflow optimization and IT support. I am currently integrating my functional vision with a strong technical foundation in **Cybersecurity**, aiming to mitigate risks and improve operational efficiency.
-
----
-
-### 🛡️ Education & Certifications
-*Key specializations grouped by area of competence:*
-
-#### 🔒 Cybersecurity Roadmap
-* **Diploma in Cybersecurity** (UNTREF) — *In progress (2026)*
-* **Security Operations Fundamentals** — *Palo Alto Networks (2026)* 🆕
-* **Introduction to ISO 27000** — *Linkedin Learning (2026)* 🆕
-* **Vulnerability Management** — *IBM Skillsbuild (2026)* 🆕
-* **Governance, Risk & Compliance (GRC)** — *IBM Skillsbuild (2025)*
-* **Introduction to Cybersecurity & Information Security** — *Fundación Telefónica (2024)*
-* **Introduction to Cybersecurity** — *Cisco Networking Academy (2024)*
-
-#### ☁️ Cloud Infrastructure & Networking
-* **AWS IAM, Shared Responsibility Model & KMS** — *AWS Skill Builder (2025)*
-* **Cloud Computing** — *Google Digital Academy (2025)*
-* **Networking Basics** — *Cisco Networking Academy (2025)*
-* **Introduction to Threat Landscape 3.0** — *Fortinet (2025)*
-
-#### 📊 Data, Programming & Administration
-* **SQL (Databases)** — *Udemy (2026)*
-* **Oracle Database Programming - PL/SQL** — *UTN FRBA (2025)*
-* **Digital Transformation, Data Science & GenAI** — *Santander Open Academy (2025)*
-* **Accounting Assistant** — *Eddis Educativa (2023)*
+I am a professional with over 4 years of experience in operational processes, enterprise systems, and access administration. I bridge the gap between business needs and technical execution, integrating a solid functional background with advanced competencies in **Cybersecurity (IAM, GRC, SOC)** and **Cloud Security**. Currently focused on transitioning into specialized technical security and risk management roles.
 
 ---
 
-### 🛠 Tech Stack
-* **Cloud & Infrastructure:** AWS (S3, Amplify, IAM), Cloud Security.
-* **Data & Analysis:** Power BI, SQL (MySQL Workbench), PL/SQL (Oracle Apex).
-* **Security and Monitoring:** Wireshark, Splunk (SIEM).
-* **Development & Automation:** Python (Scripting), Pycharm, Visual Studio Code, Git/GitHub.
-* **Management & Agile:** Jira, Trello, Confluence, Scrum/Kanban.
+## 🛡️ Education & Certifications
+
+### 🎓 Education
+* **Diploma in Cybersecurity** — Universidad Nacional de Tres de Febrero (UNTREF) | *Graduate / Final Project Approved (Certificate pending issuance)*
+
+### 🔒 Cybersecurity, GRC & SOC
+* **GRC Access Control Fundamentals** — SAP (2026)
+* **OSINT Module** — C1b3rwall Academy (2026)
+* **Security Operations Fundamentals** — Palo Alto Networks (2026)
+* **Vulnerability Management Essentials** — IBM Skillsbuild (2026)
+* **Governance, Risk & Compliance (GRC)** — IBM Skillsbuild (2025)
+* **Introduction to ISO 27000** — LinkedIn Learning (2026)
+* **Introduction to Threat Landscape 3.0** — Fortinet (2025)
+
+### ☁️ Cloud Security & Networking
+* **Security Fundamentals, IAM, KMS & Basic Environment Audit** — AWS Skill Builder (2025/2026)
+* **Networking Basics** — Cisco Networking Academy (2025)
+
+### 📊 Data, Programming & Administration
+* **SQL (MySQL)** — Udemy (2026)
+* **Oracle Database Programming - PL/SQL (Oracle APEX)** — UTN FRBA (2025)
+* **Digital Transformation, Data Science & GenAI** — Santander Open Academy (2025)
 
 ---
 
-### 🚀 Featured Projects
-* [**cybersecurity-labs**](https://github.com/lucasgm94/cybersecurity-labs): Hands-on security practice and vulnerability assessment.
-* [**cloud-engineering-labs**](https://github.com/lucasgm94/cloud-engineering-labs): Hands-on laboratories for secure cloud deployments and infrastructure automation.
-* [**data-analysis-labs**](https://github.com/lucasgm94/data-analysis-labs): Data models and reports for strategic decision-making.
-* [**code-labs**](https://github.com/lucasgm94/code-labs): Automation scripts and coding exercises in Python/SQL.
+## 🛠️ Tech Stack & Skills
+
+* **Security & GRC:** Identity & Access Management (IAM), Microsoft Entra ID, GRC, Gap Analysis, CIS Controls / Benchmarks, Segregation of Duties (SoD), Vulnerability Management, ISO/IEC 27001 / 27000 family, OSINT, MITRE ATT&CK.
+* **Operations & Networking:** SOC Simulation (Splunk, TryHackMe), Wireshark, OSI & TCP/IP Networking, Linux (Kali Linux).
+* **Cloud & Systems:** AWS (IAM, KMS, S3, Amplify), Docker, VirtualBox.
+* **Data & Scripting:** SQL, PL/SQL, Python (practical scripting), PowerShell, Power BI.
+* **Management & Agile:** Jira, Confluence, Trello, Notion, Miro, GLPI.
 
 ---
 
-### ⚡ Fun Facts
-📚 **Lifelong learner** 
-• 🌐 **Trilingual:** Spanish (Native), English (C2 - Advanced), Japanese (N5 - Intermediate) 
-• 🚀 **Focused on transitioning into technical security roles.**
+## 🌐 Languages & Fun Facts
+
+* **Trilingual Communication:** 
+  * 🇪🇸 **Spanish:** Native
+  * 🇬🇧 **English:** Advanced (EF SET C2 - 73/100)
+  * 🇯🇵 **Japanese:** Basic / Intermediate (JLPT N5 - 144/180)
+* 📚 **Lifelong Learner** • Continuously expanding knowledge at the intersection of business processes and offensive/defensive security.
 
 ---
 
-### 📫 Let's Connect
-[**LinkedIn**](https://linkedin.com/in/lucas-gaston-martinez)
+## 📫 Let's Connect
+
+* **LinkedIn:** [lucas-gaston-martinez](https://www.linkedin.com/in/lucas-gaston-martinez/)
